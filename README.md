@@ -25,7 +25,7 @@
 
 <td width="40%" align="center" valign="middle">
 
-<img src="assets/night-coder.gif" alt="Night Coder"/>
+<img src="assets/lofi-coder.gif" alt="Lofi Night Coding"/>
 
 <i>Late night coding vibes 🌙</i>
 
