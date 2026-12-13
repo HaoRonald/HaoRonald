@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=50&pause=800&color=FF5733F2&center=true&vCenter=true&width=800&lines=Hello%2C+World!;Xin+ch%C3%A0o%2C+Th%E1%BA%BF+gi%E1%BB%9Bi!;Bonjour%2C+le+monde!;%C2%A1Hola%2C+Mundo!;Hallo%2C+Welt!;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81%E4%B8%96%E7%95%8C!;%EC%95%88%EB%85%95%2C+%EC%84%B8%EC%83%81!;%E4%BD%A0%E5%A5%BD%EF%BC%8C%E4%B8%96%E7%95%8C%EF%BC%81" alt="Typing SVG"/></a>
+<img src="assets/header.svg" alt="Nguyen Van Hao - Software Engineer" width="100%"/>
 
 <br/><br/>
 
