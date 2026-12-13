@@ -25,9 +25,9 @@
 
 <td width="40%" align="center" valign="middle">
 
-<img src="assets/usagi.gif" alt="Usagi"/>
+<img src="assets/night-coder.gif" alt="Night Coder"/>
 
-<i>I like Usagi</i>
+<i>Late night coding vibes 🌙</i>
 
 </td>
 
