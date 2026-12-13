@@ -19,7 +19,7 @@
 
 <td width="60%" valign="top">
 
-<img src="assets/terminal.svg" alt="Whoami Terminal" width="700">
+<img src="assets/profile-card.svg" alt="Nguyen Van Hao Profile Card" width="700">
 
 </td>
 
